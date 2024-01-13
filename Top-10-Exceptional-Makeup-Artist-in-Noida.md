@@ -27,7 +27,7 @@ Located at B/16, Noida 201301 UP, India, Taani Vaani Makeovers serves as a sanct
 
 ### 9. SKS- Makeovers
 SKS Makeovers, nestled in the heart of Supertech Emerald Court in Sector 93A, Noida, specializes in an array of premium services. Their expertise shines through HD Bridal Makeup, ensuring a flawless look for your big day. Whether it's crafting stunning Cocktail/Mehndi looks or catering to destination weddings, their talent transforms your vision into reality. Not just for brides, they offer skilled Groom Makeup services too. Additionally, SKS Makeovers goes beyond by offering professional Makeup & Hairstyle courses, empowering enthusiasts with industry techniques. Visit their location in Uttar Pradesh 201303 for an experience defined by skill, creativity, and excellence.
-![makeup](https://b682e934d7e42d7a0b72-1c58ff5211f827b1e0960bbe2c8e6e2b.ssl.cf3.rackcdn.com/27_c274b9e7-1f7d-46f4-bbee-22bdc9b71131.jpg)
+![makeup](https://avatars.mds.yandex.net/i?id=b41ea495838c3333478d732e6c6ddd47a97eab2c-9205558-images-thumbs&ref=rim&n=33&w=200&h=200)
 ### 10. Shweta Gargi Makeup Artist
 Shweta Gargi, an acclaimed makeup artist based in Amrpali Silicon City, Noida, Uttar Pradesh 201306, India, excels in various beauty services. Notably, her expertise lies in providing customized makeup solutions for a wide range of occasions. Being a versatile artist, she specializes in party makeup, bridal makeup, and hair styling. Moreover, with her keen eye for detail and a dedication to accentuating natural beauty, Shweta Gargi distinguishes herself. Her exceptional artistry ensures clients receive stunning transformations and tailored services that precisely match their preferences and suit the requirements of any event.
 
