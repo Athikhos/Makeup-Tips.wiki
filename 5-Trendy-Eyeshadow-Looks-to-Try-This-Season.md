@@ -1,6 +1,7 @@
 **# Introduction:**
 
 As the seasons change, so do the trends in makeup. One of the most versatile and expressive aspects of makeup artistry is eyeshadow. From soft and subtle to bold and dramatic, the options are endless. This season, it's all about embracing creativity and experimenting with new looks. Whether you're a makeup enthusiast or a beginner looking to explore different styles, these five trendy eyeshadow looks will inspire you to elevate your makeup game. For personalized recommendations, seek professional advice from a reliable [makeup artist in Noida](https://gliss.in/makeup-artists-in-noida).
+
 ![eyeshadow](https://avatars.mds.yandex.net/i?id=2a0000017a167eebadd2dfef1c5df073ecc6-5163807-images-thumbs&ref=rim&n=33&w=321&h=200)
 
 **## 1. Monochromatic Magic: Eyeshadow**
@@ -18,6 +19,7 @@ Eyeliner is taking center stage this season, but with a twist. Instead of the cl
 **## 4. Shimmering Metallics:**
 
 Metallic eyeshadows are a staple in any makeup collection, and this season, they're taking on a whole new level of shine. From shimmering golds and bronzes to dazzling silvers and rose golds, metallic eyeshadows add instant glamour and allure to any look. Apply your chosen metallic shade to the lid using your finger or a damp brush for maximum intensity and sparkle. For added dimension, layer different metallic shades or mix metallics with matte shadows for a multidimensional effect. Pair your metallic eyes with a nude lip for a balanced and effortlessly chic finish.
+
 ![eyeshadow](https://avatars.mds.yandex.net/i?id=2e752aab36d2a2422c772c28d6afd5a6-4078110-images-thumbs&ref=rim&n=33&w=267&h=200)
 
 **## 5. Bold and Bright: Eyeshadow**
